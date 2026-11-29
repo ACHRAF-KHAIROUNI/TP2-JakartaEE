@@ -1,4 +1,4 @@
-package ma.emsi.khairouni;
+/*package ma.emsi.khairouni;
 
 import dev.langchain4j.model.embedding.EmbeddingModel;
 import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
@@ -97,4 +97,4 @@ public class Test4Embeddings {
             System.out.println();
         }
     }
-}
+}*/
