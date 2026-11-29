@@ -10,15 +10,16 @@ public class Test1 {
 
         Dotenv dotenv = Dotenv.load();
         String cle = dotenv.get("GEMINI_API_KEY");
+        String modelename =  dotenv.get("MODELai");
 
         ChatModel modele = GoogleGenAiChatModel.builder()
                 .apiKey(cle)
-                .modelName("gemini-3.1-flash-lite")
+                .modelName(modelename)
                 .temperature(0.7)
                 .build();
 
 
-        String reponse1 = modele.chat("Quelle est la capitale du Maroc ?");
+        String reponse1 = modele.chat("Quelle est la planète la plus proche du Soleil ?");
 
         System.out.println(reponse1);
 
