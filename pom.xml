@@ -43,6 +43,10 @@
             <version>3.0.2</version>
         </dependency>
 
+        <dependency>
+            <groupId>dev.langchain4j</groupId>
+            <artifactId>langchain4j-embeddings-bge-small-en-v15</artifactId>
+        </dependency>
 
     </dependencies>
 
